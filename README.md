@@ -22,7 +22,7 @@ Based in **Hong Kong**, I bridge business strategy, operational execution, and h
 ### Core Stack
 * **Languages & Frameworks:** JavaScript / TypeScript, Next.js, Python, SQL
 * **AI & Local Models:** Agentic Workflows, Tool Calling, RAG, Local LLMs (Ollama, Gemma, Qwen, Llama), Python Analytics Hooks
-* **Integrations & Infrastructure:** QuickBooks Online API, Shopify API, Email/SMS Gateways, Cloudflare, Cloud-Ready Architecture
+* **Integrations & Infrastructure:** SAP S/4 HANA (Finance & Logistic), SAP SuccessFactors, QuickBooks Online API, Shopify API, Email/SMS Gateways, Cloudflare, Cloud-Ready Architecture
 
 ---
 
